@@ -1,0 +1,1 @@
+g++ -std=c++17 game.cpp -o CalendarGame -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
