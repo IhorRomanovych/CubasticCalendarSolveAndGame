@@ -1,0 +1,7 @@
+*.exe
+*.ilk
+*.obj
+*.pdb
+
+3D_Game/*
+.vscode/*
